@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> SwiftCart |  </title>
+  <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon">
+
+  <!-- Font awsome  -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Tailwind and Daisu  -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Font intrigation -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <!-- Style is connected -->
+   <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+  <!-- Navbar --> 
+<nav class="w-auto">
+  <div class="navbar bg-base-100 shadow-sm">
+    <div class="navbar-start">
+      <div class="dropdown">
+        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+        </div>
+        <ul
+          tabindex="-1"
+          class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+    
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          
+          
+        </ul>
+      </div>
+      <a class="btn btn-ghost text-xl"><span class="text-blue-700">SwiftCart</span></a>
+    </div>
+    <div class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal px-1">
+       
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="navbar-end">
+      <a class="btn">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </a>
+    </div>
+  </div>
+
+</nav>
+
+
+
+<!-- Footer -->
+<footer>
+  <footer class="bg-gray-900 text-gray-300">
+    <div class="max-w-7xl mx-auto px-6 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+        
+        <!-- Brand -->
+        <div>
+          <h2 class="text-2xl font-bold text-indigo-500">SwiftCart</h2>
+          <p class="mt-4 text-sm text-gray-400">
+            Your one-stop shop for fashion and lifestyle needs. 
+            Quality products, fast delivery, and excellent support.
+          </p>
+        </div>
+  
+        <!-- Quick Links -->
+        <div>
+          <h3 class="text-white font-semibold mb-4">Quick Links</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="hover:text-white">Home</a></li>
+            <li><a href="#" class="hover:text-white">Products</a></li>
+            <li><a href="#" class="hover:text-white">About</a></li>
+            <li><a href="#" class="hover:text-white">Contact</a></li>
+          </ul>
+        </div>
+  
+        <!-- Support -->
+        <div>
+          <h3 class="text-white font-semibold mb-4">Support</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="hover:text-white">FAQ</a></li>
+            <li><a href="#" class="hover:text-white">Shipping</a></li>
+            <li><a href="#" class="hover:text-white">Returns</a></li>
+            <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+          </ul>
+        </div>
+  
+        <!-- Newsletter -->
+        <div>
+          <h3 class="text-white font-semibold mb-4">
+            Subscribe to our newsletter
+          </h3>
+          <p class="text-sm text-gray-400 mb-4">
+            The latest news, articles, and resources sent to your inbox weekly.
+          </p>
+          <div class="flex text-sm">
+            <input
+              type="email"
+              placeholder="Enter your email"
+              class="w-full px-4  rounded-l-lg text-white focus:outline-none"
+            />
+            <button
+              class="bg-indigo-600 text-white px-2 py-2 mx-4 rounded-r-lg hover:bg-indigo-700 btn btn-sm">
+              Subscribe
+            </button>
+          </div>
+        </div>
+  
+      </div>
+  
+      <!-- Bottom Bar -->
+      <div class="border-t border-gray-700 mt-10 pt-6 flex flex-col md:flex-row items-center justify-between">
+        <p class="text-sm text-gray-500">
+          © 2025 SwiftCart, Inc. All rights reserved.
+        </p>
+  
+        <!-- Social Icons -->
+        <div class="flex space-x-4 mt-4 md:mt-0">
+          <a href="#" class="hover:text-white"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="hover:text-white"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" class="hover:text-white"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="hover:text-white"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="hover:text-white"><i class="fa-regular fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</footer>
+
+
+  
+</body>
+</html>
